@@ -1,0 +1,28 @@
+{
+  "owners": {
+    "intake": "coordination",
+    "review": "coordination",
+    "reference": "reference-manager",
+    "screenshots": "file-manager",
+    "clipboard": "snippet-manager",
+    "context": "coordination",
+    "memory": "coordination",
+    "notes": "reference-manager",
+    "rules": "coordination",
+    "assets": "file-manager",
+    "report": "coordination"
+  },
+  "agents": [
+    "coordination",
+    "reference-manager",
+    "file-manager",
+    "snippet-manager",
+    "mail-manager",
+    "chat-manager",
+    "local-executor",
+    "code-executor",
+    "qa",
+    "agents"
+  ],
+  "conflicted": []
+}
