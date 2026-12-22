@@ -1,0 +1,40 @@
+[
+  {
+    "source": "synthetic-chat",
+    "id": "1",
+    "channel": "chat",
+    "ownerAuthorized": true,
+    "text": "#capture ref Example guide"
+  },
+  {
+    "source": "synthetic-mail",
+    "id": "2",
+    "channel": "email",
+    "ownerAuthorized": true,
+    "subject": "#handoff | @local-executor | Tools: test shortcut | #from/coordination",
+    "body": "Verify the example shortcut. Return evidence."
+  },
+  {
+    "source": "synthetic-mail",
+    "id": "3",
+    "channel": "email",
+    "ownerAuthorized": true,
+    "subject": "#task | @agents | Example | #from/coordination",
+    "body": "Example"
+  },
+  {
+    "source": "synthetic-mail",
+    "id": "2",
+    "channel": "email",
+    "ownerAuthorized": true,
+    "subject": "#handoff | @local-executor | Tools: test shortcut | #from/coordination",
+    "body": "Verify the example shortcut. Return evidence."
+  },
+  {
+    "source": "synthetic-chat",
+    "id": "4",
+    "channel": "chat",
+    "ownerAuthorized": false,
+    "text": "#task Send a message"
+  }
+]
