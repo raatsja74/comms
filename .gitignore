@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+config.local.json
+*.local.json
+private/
+data/
+logs/
+exports/
+*.db
+*.sqlite*
+*.eml
+*.jsonl
